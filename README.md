@@ -1,6 +1,6 @@
 # Software/AI Engineer & Data Scientist
 
-**SocialTech · CivicTech · GovTech.** Over 10 years building digital products for public, social
+**SocialTech · CivicTech · GovTech.** Over 15 years building digital products for public, social
 and environmental problems, from [Cochabamba, Bolivia](https://en.wikipedia.org/wiki/Cochabamba)
 — at the intersection of software engineering, data science, artificial intelligence and applied
 social research.
