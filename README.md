@@ -1,14 +1,13 @@
-# Software/AI Engineer & Data Scientist
+# Software Engineer, Data Scientist & Sociologist
 
-**SocialTech · CivicTech · GovTech.** Over 15 years building digital products for public, social
-and environmental problems, from [Cochabamba, Bolivia](https://en.wikipedia.org/wiki/Cochabamba)
-— at the intersection of software engineering, data science, artificial intelligence and applied
-social research.
+**I research digital society, build the tools to study it and tell the story with data.** Over 15 years
+of digital products for public, social and environmental problems, from
+[Cochabamba, Bolivia](https://en.wikipedia.org/wiki/Cochabamba).
 
 - 🚀 Head of [Lab TecnoSocial](https://labtecnosocial.org/) since 2018 · 40+ digital projects
 - 🎓 MSc in Software Engineering (UNIR) · Computational Social Science (UC Davis) · Taught courses across multiple universities: UMSS, UCB, UPB, and UNIFRANZ.
 - 🤝 Open to collaboration and new opportunities · remote or hybrid
-- ⚡ `#tech4good`
+- ⚡ SocialTech · CivicTech · GovTech · `#tech4good`
 
 ## 📦 Open source I maintain
 
