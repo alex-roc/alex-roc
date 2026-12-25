@@ -54,9 +54,20 @@ Published, reviewed and kept up to date. Anyone can install it today.
 - **[SimiGPT](https://labtecnosocial.org/simigpt-modelo-de-lenguaje-para-el-fortalecimiento-del-quechua-boliviano/)** — Prototype of a language model for the strengthening of Bolivian Quechua *(in progress)*
 - **Temis Bot** — Legal chatbot on Bolivian legislation *(coming soon)*
 
-## 📊 Data platforms, catalogs and data journalism
+## 📰 Data journalism
 
-- **[Con Chuwis](https://conchuwis.com/)** — Data journalism and explanatory journalism from Bolivia
+I report, write and present videos at **[Con Chuwis](https://conchuwis.com/)**, Lab TecnoSocial's outlet for data and
+explanatory journalism from Bolivia (in Spanish).
+
+- **[What panettone prices teach us about inflation](https://conchuwis.com/paneton-pan-crisis/)** — Eight years of prices in Bolivia · [video](https://www.tiktok.com/@conchuwis/video/7722498749389425940)
+- **[What lies behind digital scams in Bolivia](https://conchuwis.com/estafas-digitales-bolivia/)** — The trail of a pirate app: ads, web pages, code and bank accounts, with Valeria Peredo · [video](https://www.tiktok.com/@conchuwis/video/7720495552508480775)
+- **[2027 budget: who wins and who loses?](https://conchuwis.com/pge-2027-quienes-reciben/)** — Which public entities would get more or less money · [video](https://www.tiktok.com/@conchuwis/video/7718022220576017684)
+- **[The State makes money with the companies it nationalized and loses it with those it created](https://conchuwis.com/empresas-publicas-cerrar/)** — Financial statements of state-owned companies · [video](https://www.tiktok.com/@conchuwis/video/7715676587856842002)
+- **[Diesel has a formula, but the government picks how many days to average](https://conchuwis.com/formula-diesel/)** — One formula, a different price per window · [video](https://www.tiktok.com/@conchuwis/video/7714557419744988424)
+- **[The mining expanding in the Misicuni basin](https://conchuwis.com/la-mineria-que-se-expande-en-la-cuenca-de-misicuni/)** — Satellite images, 2010–2026 · [video](https://www.tiktok.com/@conchuwis/video/7706892989720694023)
+
+## 📊 Data platforms and catalogs
+
 - **[SoftBo](https://softbo.labtecnosocial.org/)** — Open map of software made in Bolivia: catalog, sector mapping, developer directory and an AI assistant
 - **[Bolivian music catalog](https://musicadebolivia.com/)** — Bolivian music from Andean folklore to the 2026 scene, browsed like a radio dial by decade
 - **[Ciudatos Lab](https://ciudatoslab.org/)** — Open data, visualization and modeling for urban issues in Bolivia
